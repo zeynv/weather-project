@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогноз погоды</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="weather">
+        <div class="weather-panel">
+            <div class="weather-panel__sidebar">
+                <div class="weather-panel__search">
+                    <img src="assets/img/Vector.png" alt="Поиск" class="weather-panel__search-icon">
+                    <input type="text" class="weather-panel__search-input" placeholder="Найти свой город ...">
+                </div>
+                <div class="weather-panel__current">
+                    <img src="assets/img/ics/Group-3.svg" class="weather-panel__current-icon" alt="Текущая погода">
+                    <div class="weather-panel__current-info">
+                        <p class="weather-panel__temperature">24 <sup>°C</sup></p>
+                        <p class="weather-panel__date">Суббота, <span>15:00</span></p>
+                        <div class="weather-panel__divider"></div>
+                        <div class="weather-panel__conditions">
+                            <div class="weather-panel__condition weather-panel__condition--cloudy">
+                                <img src="assets/img/today-info1.svg" alt="Облачно">
+                                <p>Облачно</p>
+                            </div>
+                            <div class="weather-panel__condition weather-panel__condition--precipitation">
+                                <img src="assets/img/today-info2.svg" alt="Осадки">
+                                <p>Осадки - 30%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="weather-panel__forecast">
+                <div class="weather-panel__weekly">
+                    <div class="weather-panel__day">
+                        <p class="weather-panel__day-name">Воскресенье</p>
+                        <p class="weather-panel__day-date">7 сентября</p>
+                        <img src="assets/img/ics/Group-12.svg" alt="Погода">
+                        <p class="weather-panel__day-temp">24° <span class="weather-panel__day-temp--night">17°</span></p>
+                    </div>
+                    <div class="weather-panel__day">
+                        <p class="weather-panel__day-name">Понедельник</p>
+                        <p class="weather-panel__day-date">8 сентября</p>
+                        <img src="assets/img/ics/Group-12.svg" alt="Погода">
+                        <p class="weather-panel__day-temp">25° <span class="weather-panel__day-temp--night">18°</span></p>
+                    </div>
+                    <div class="weather-panel__day">
+                        <p class="weather-panel__day-name">Вторник</p>
+                        <p class="weather-panel__day-date">9 сентября</p>
+                        <img src="assets/img/ics/Group-12.svg" alt="Погода">
+                        <p class="weather-panel__day-temp">23° <span class="weather-panel__day-temp--night">16°</span></p>
+                    </div>
+                    <div class="weather-panel__day">
+                        <p class="weather-panel__day-name">Среда</p>
+                        <p class="weather-panel__day-date">10 сентября</p>
+                        <img src="assets/img/ics/Group-12.svg" alt="Погода">
+                        <p class="weather-panel__day-temp">22° <span class="weather-panel__day-temp--night">15°</span></p>
+                    </div>
+                    <div class="weather-panel__day">
+                        <p class="weather-panel__day-name">Четверг</p>
+                        <p class="weather-panel__day-date">11 сентября</p>
+                        <img src="assets/img/ics/Group-12.svg" alt="Погода">
+                        <p class="weather-panel__day-temp">26° <span class="weather-panel__day-temp--night">19°</span></p>
+                    </div>
+                   
+                </div>
+                <div class="weather-panel__details">
+                    <p class="weather-panel__details-title">Сегодняшние события</p>
+                    <div class="weather-panel__details-items">
+                        <div class="weather-panel__detail">
+                            <img src="assets/img/weather.png" class="weather-panel__detail-icon" alt="Ветер">
+                            <p class="weather-panel__detail-value">12</p>
+                            <p class="weather-panel__detail-unit">m/s</p>
+                            <p class="weather-panel__detail-label">Ветер</p>
+                        </div>
+                        <div class="weather-panel__detail">
+                            <img src="assets/img/osadk.png" class="weather-panel__detail-icon" alt="Ветер">
+                            <p class="weather-panel__detail-value">12</p>
+                            <p class="weather-panel__detail-unit">%</p>
+                            <p class="weather-panel__detail-label">Осадки</p>
+                        </div>
+                        <div class="weather-panel__detail weather-panel__detail--city">
+                            <p class="weather-panel__city">Махачкала</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="assets/script.js"></script>
+</body>
+</html>
